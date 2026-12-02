@@ -1,0 +1,210 @@
+{
+  "generatedAt": "2026-12-02T17:09:33.532032+07:00",
+  "bundle": "antigravity-unified-config",
+  "repos": {
+    "multica-ai/andrej-karpathy-skills": {
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "branch": "main",
+      "commitSha": "2c606141936f1eeef17fa3043a72095b4765b9c2"
+    },
+    "obra/superpowers": {
+      "url": "https://github.com/obra/superpowers",
+      "branch": "main",
+      "commitSha": "22f0b463e7a5e579904dd6211a520321035526f7"
+    },
+    "mattpocock/skills": {
+      "url": "https://github.com/mattpocock/skills",
+      "branch": "main",
+      "commitSha": "bbadaa631c37af594e5a05c9cefacd9956136b18"
+    },
+    "pbakaus/impeccable": {
+      "url": "https://github.com/pbakaus/impeccable",
+      "branch": "main",
+      "commitSha": "89dd7ea1627fa5a68fc528212293fa9e46ee8972"
+    },
+    "anthropics/skills": {
+      "url": "https://github.com/anthropics/skills",
+      "branch": "main",
+      "commitSha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
+    },
+    "CloudAI-X/threejs-skills": {
+      "url": "https://github.com/CloudAI-X/threejs-skills",
+      "branch": "main",
+      "commitSha": "0e181866f095b5f06d005133876e926515390d95"
+    },
+    "emilkowalski/skills": {
+      "url": "https://github.com/emilkowalski/skills",
+      "branch": "main",
+      "commitSha": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
+    },
+    "EL4CTEO/blender-skills": {
+      "url": "https://github.com/EL4CTEO/blender-skills",
+      "branch": "main",
+      "commitSha": "ab601e27a247c18773924188eb580f81c561b249"
+    }
+  },
+  "items": [
+    {
+      "tier": "global-rule",
+      "name": "karpathy-upstream-SKILL.md",
+      "repo": "multica-ai/andrej-karpathy-skills",
+      "sourcePath": "skills/karpathy-guidelines/SKILL.md",
+      "path": "config/GEMINI.md",
+      "notes": "Distilled 4-pillar Karpathy core embedded in config/GEMINI.md"
+    },
+    {
+      "tier": "global-skills",
+      "name": "systematic-debugging",
+      "repo": "obra/superpowers",
+      "sourcePath": "skills/systematic-debugging",
+      "path": "skills/systematic-debugging"
+    },
+    {
+      "tier": "global-skills",
+      "name": "verification-before-completion",
+      "repo": "obra/superpowers",
+      "sourcePath": "skills/verification-before-completion",
+      "path": "skills/verification-before-completion"
+    },
+    {
+      "tier": "global-skills",
+      "name": "test-driven-development",
+      "repo": "obra/superpowers",
+      "sourcePath": "skills/test-driven-development",
+      "path": "skills/test-driven-development"
+    },
+    {
+      "tier": "global-skills",
+      "name": "improve-codebase-architecture",
+      "repo": "mattpocock/skills",
+      "sourcePath": "skills/engineering/improve-codebase-architecture",
+      "path": "skills/improve-codebase-architecture"
+    },
+    {
+      "tier": "global-skills",
+      "name": "impeccable",
+      "repo": "pbakaus/impeccable",
+      "sourcePath": ".gemini/skills/impeccable",
+      "path": "skills/impeccable"
+    },
+    {
+      "tier": "global-skills",
+      "name": "pdf",
+      "repo": "anthropics/skills",
+      "sourcePath": "skills/pdf",
+      "path": "skills/pdf"
+    },
+    {
+      "tier": "global-skills",
+      "name": "docx",
+      "repo": "anthropics/skills",
+      "sourcePath": "skills/docx",
+      "path": "skills/docx"
+    },
+    {
+      "tier": "project-skills",
+      "name": "mcp-builder",
+      "repo": "anthropics/skills",
+      "sourcePath": "skills/mcp-builder",
+      "path": "project-skills/mcp-builder"
+    },
+    {
+      "tier": "project-skills",
+      "name": "pptx",
+      "repo": "anthropics/skills",
+      "sourcePath": "skills/pptx",
+      "path": "project-skills/pptx"
+    },
+    {
+      "tier": "project-skills",
+      "name": "xlsx",
+      "repo": "anthropics/skills",
+      "sourcePath": "skills/xlsx",
+      "path": "project-skills/xlsx"
+    },
+    {
+      "tier": "project-skills",
+      "name": "threejs-fundamentals",
+      "repo": "CloudAI-X/threejs-skills",
+      "sourcePath": "skills/threejs-fundamentals",
+      "path": "project-skills/threejs-fundamentals"
+    },
+    {
+      "tier": "project-skills",
+      "name": "threejs-geometry",
+      "repo": "CloudAI-X/threejs-skills",
+      "sourcePath": "skills/threejs-geometry",
+      "path": "project-skills/threejs-geometry"
+    },
+    {
+      "tier": "project-skills",
+      "name": "threejs-materials",
+      "repo": "CloudAI-X/threejs-skills",
+      "sourcePath": "skills/threejs-materials",
+      "path": "project-skills/threejs-materials"
+    },
+    {
+      "tier": "project-skills",
+      "name": "threejs-lighting",
+      "repo": "CloudAI-X/threejs-skills",
+      "sourcePath": "skills/threejs-lighting",
+      "path": "project-skills/threejs-lighting"
+    },
+    {
+      "tier": "project-skills",
+      "name": "threejs-loaders",
+      "repo": "CloudAI-X/threejs-skills",
+      "sourcePath": "skills/threejs-loaders",
+      "path": "project-skills/threejs-loaders"
+    },
+    {
+      "tier": "project-skills",
+      "name": "threejs-performance",
+      "repo": "CloudAI-X/threejs-skills",
+      "sourcePath": "skills/threejs-performance",
+      "path": "project-skills/threejs-performance"
+    },
+    {
+      "tier": "project-skills",
+      "name": "animation-performance",
+      "repo": "emilkowalski/skills",
+      "sourcePath": "skills/animation-performance",
+      "path": "project-skills/animation-performance"
+    },
+    {
+      "tier": "global-skills",
+      "name": "blender-core",
+      "repo": "EL4CTEO/blender-skills",
+      "sourcePath": "skills/blender-core",
+      "path": "skills/blender-core"
+    },
+    {
+      "tier": "global-skills",
+      "name": "blender-asset-qa",
+      "repo": "EL4CTEO/blender-skills",
+      "sourcePath": "skills/blender-asset-qa",
+      "path": "skills/blender-asset-qa"
+    },
+    {
+      "tier": "global-skills",
+      "name": "blender-hardsurface-modeling",
+      "repo": "EL4CTEO/blender-skills",
+      "sourcePath": "skills/blender-hardsurface-modeling",
+      "path": "skills/blender-hardsurface-modeling"
+    },
+    {
+      "tier": "global-skills",
+      "name": "blender-lighting-lookdev",
+      "repo": "EL4CTEO/blender-skills",
+      "sourcePath": "skills/blender-lighting-lookdev",
+      "path": "skills/blender-lighting-lookdev"
+    },
+    {
+      "tier": "global-skills",
+      "name": "blender-rendering",
+      "repo": "EL4CTEO/blender-skills",
+      "sourcePath": "skills/blender-rendering",
+      "path": "skills/blender-rendering"
+    }
+  ]
+}

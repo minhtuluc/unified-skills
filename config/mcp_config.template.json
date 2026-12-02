@@ -1,0 +1,42 @@
+{
+  "mcpServers": {
+    "sketchup": {
+      "command": "python",
+      "args": [
+        "-m",
+        "sketchup_mcp.server"
+      ]
+    },
+    "arduino": {
+      "command": "node",
+      "args": [
+        "{{APPDATA}}/npm/node_modules/arduino-mcp-server/build/index.js"
+      ],
+      "env": {
+        "ARDUINO_CLI_PATH": "{{APPDATA}}/npm/arduino-cli.exe"
+      }
+    },
+    "blender": {
+      "command": "python",
+      "args": [
+        "-m",
+        "blmcp"
+      ],
+      "env": {
+        "BLENDER_MCP_HOST": "localhost",
+        "BLENDER_MCP_PORT": "9876"
+      }
+    },
+    "serena": {
+      "command": "{{USER_HOME}}/.local/bin/serena.exe",
+      "args": [
+        "start-mcp-server",
+        "--context",
+        "antigravity",
+        "--project-from-cwd",
+        "--open-web-dashboard",
+        "False"
+      ]
+    }
+  }
+}
